@@ -4,5 +4,5 @@ From the administrate root directory, run:
 unicorn -c config/unicorn.rb
 ```
 
-Access with: [http://localhost:8080/admin]
+Access with: [http://localhost:8080/admin](http://localhost:8080/admin)
 

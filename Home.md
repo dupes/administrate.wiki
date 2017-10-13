@@ -1,3 +1,6 @@
+### Setup
+The database is configured from spec/example_app/config.
+
 ### Start the sample app
 From the administrate root directory, run:
 ```
